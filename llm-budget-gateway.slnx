@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/LlmBudgetGateway/LlmBudgetGateway.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/LlmBudgetGateway.Tests/LlmBudgetGateway.Tests.csproj" />
+  </Folder>
+</Solution>

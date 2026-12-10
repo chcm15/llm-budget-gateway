@@ -1,0 +1,19 @@
+# Build output
+bin/
+obj/
+artifacts/
+TestResults/
+
+# Local secrets and runtime data
+.env
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
